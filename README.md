@@ -9,7 +9,7 @@ this is its own repository (`rami-maalouf/pocket-soundboard`). it started in the
 - tap: play the sound from the start
 - hold a pad that has a sound: record over it
 
-six pads: clink, thud, zip, crinkle, knock, whoosh. recordings stay between launches.
+six pads: clink, thud, zip, squackle, knock, whoosh. recordings stay between launches.
 
 ## run it
 

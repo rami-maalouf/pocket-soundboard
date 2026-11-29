@@ -39,3 +39,10 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# local metro and QR artifacts from box dev servers
+metro.log
+metro.prev.log
+devclient-link.txt
+devclient-qr.png
+expogo-qr.png

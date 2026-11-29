@@ -11,7 +11,7 @@ export const PADS: PadConfig[] = [
   { id: 'pad-1', name: 'Clink', color: 'yellow' },
   { id: 'pad-2', name: 'Thud', color: 'orange' },
   { id: 'pad-3', name: 'Zip', color: 'green' },
-  { id: 'pad-4', name: 'Crinkle', color: 'cyan' },
+  { id: 'pad-4', name: 'Squackle', color: 'cyan' },
   { id: 'pad-5', name: 'Knock', color: 'purple' },
   { id: 'pad-6', name: 'Whoosh', color: 'pink' },
 ];
